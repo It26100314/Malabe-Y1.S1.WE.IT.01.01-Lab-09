@@ -5,7 +5,7 @@ public class IT26100314Lab9Q2 {
 
     public static double circleArea(double radius) {
 
-        double area = Math.PI * Math.pow(radius, 2);
+        double area = Math.PI *radius*radius;
 
         return area;
     }
